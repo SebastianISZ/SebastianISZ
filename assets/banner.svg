@@ -81,5 +81,5 @@
   <circle cx="1060" cy="76" r="62" fill="url(#accent)" opacity="0.5" filter="url(#soft)" class="pulse"/>
   <circle cx="1060" cy="76" r="52" fill="#070a12" stroke="#1e293b" stroke-width="2"/>
   <circle class="ring" cx="1060" cy="76" r="58" fill="none" stroke="url(#accent)" stroke-width="3" stroke-dasharray="70 22" stroke-linecap="round"/>
-  <text x="1060" y="91" text-anchor="middle" class="sans" font-size="40" font-weight="800" fill="url(#accent)">Ryu</text>
+  <text x="1060" y="91" text-anchor="middle" class="sans" font-size="40" font-weight="800" font-style="italic" fill="url(#accent)">Ryu</text>
 </svg>
