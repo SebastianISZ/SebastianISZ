@@ -24,7 +24,7 @@ Database and automation developer from Popayán, Colombia. I help businesses org
 ### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cs,flutter,mongodb,mysql,html,css,js,cloudflare,linux,git,github,figma&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,cs,dart,flutter,nodejs,mongodb,mysql,html,css,js,ts,aws,cloudflare,linux,git,github,figma&theme=dark" alt="Tech stack" />
 </p>
 
 <p align="center">
@@ -34,6 +34,8 @@ Database and automation developer from Popayán, Colombia. I help businesses org
   <img src="https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Business API">
   <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
 </p>
 
 ### Featured project
