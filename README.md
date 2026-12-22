@@ -53,6 +53,7 @@ Systems engineer from Popayán, Colombia, focused on databases, web development 
 
 | Project | Description | Stack |
 |---|---|---|
+| [Ascua](https://github.com/SebastianISZ/ascua) | Windows app with custom taskbar styles, per-app volume mixer and desktop monitor, in Spanish, English and Portuguese | Rust, Win32 |
 | [json-craft](https://github.com/SebastianISZ/json-craft) | Offline JSON to TypeScript interfaces, Zod schemas and searchable table converter | JavaScript |
 | [css-token-studio](https://github.com/SebastianISZ/css-token-studio) | Accessible WCAG 2.2 color palette builder with CSS, Tailwind and JSON token export | JavaScript |
 | [og-card-studio](https://github.com/SebastianISZ/og-card-studio) | Open Graph cover generator with link previews and HTML meta tags | JavaScript |
