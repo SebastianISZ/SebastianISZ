@@ -15,7 +15,7 @@
 
 ### About me
 
-Systems engineer from Colombia, focused on databases, web development and business automation. I build internal tools, REST integrations and automated customer messaging that replace manual work with simple, reliable systems.
+Systems engineer from Popayán, Colombia, focused on databases, web development and business automation. I build internal tools, REST integrations and automated customer messaging that replace manual work with simple, reliable systems.
 
 - Working remotely on web and automation projects for several businesses
 - Oracle Database, PL/SQL and Oracle APEX, with REST services (ORDS, JWT) and Flutter mobile apps
